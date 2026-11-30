@@ -1,50 +1,64 @@
-# Welcome to your Expo app 👋
+# FrictionFlux: Cybernetic Behavioral Operating System
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+FrictionFlux is a high-performance behavioral engineering platform designed to bridge the gap between quantified self-tracking and real-time intervention. It treats the human nervous system as a cybernetic loop, tracking **Energy**, **Volatility**, and **Momentum** to predict and prevent relapses.
 
-## Get started
+![FrictionFlux Header](docs/screenshots/header.png)
 
-1. Install dependencies
+## 🧬 Core Philosophy
 
+Most habit trackers are passive logs. FrictionFlux is a **predictive intervention engine**. 
+
+- **Neuro-State Tracking**: Move beyond "completed/not completed" habits. Track how every action affects your nervous system's capacity.
+- **COM-B Diagnostics**: Utilize the Capability, Opportunity, Motivation, and Behavior framework to diagnose why habits fail.
+- **The BrainOrb**: A reactive visual core that reflects your emotional state through neural pulse frequency and visual fidelity.
+
+## 🏗️ Architecture
+
+FrictionFlux is built for reliability and real-time feedback:
+
+- **Frontend**: React Native + Expo (Router)
+- **State**: Zustand + MMKV (Local Persistence)
+- **Engine**: Pure logic layer for neuro-state calculations
+- **Sync**: Supabase (Cloud Sync with offline-first support)
+- **AI**: OpenAI/Anthropic integration for behavioral context awareness
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v18+)
+- Expo Go or Development Build
+- Supabase Account
+
+### Setup
+
+1. **Clone & Install**
    ```bash
+   git clone https://github.com/your-repo/frictionflux.git
+   cd frictionflux
    npm install
    ```
 
-2. Start the app
+2. **Environment Variables**
+   Create a `.env` file (see `.env.example`):
+   ```bash
+   EXPO_PUBLIC_SUPABASE_URL=your_url
+   EXPO_PUBLIC_SUPABASE_ANON_KEY=your_key
+   OPENAI_API_KEY=your_key
+   ```
 
+3. **Run Development Server**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+## 🗺️ Roadmap
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- [x] **v0.5**: Core neuro-state engine & habit logging.
+- [ ] **v0.8**: Advanced analytics layer (Trigger window prediction).
+- [ ] **v1.0**: Multi-device cloud sync & community benchmarks.
+- [ ] **v1.5**: Bio-feedback integration (Apple Health/Google Fit).
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 📄 License
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+MIT © FrictionFlux Team
